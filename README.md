@@ -1,53 +1,53 @@
-Venkata Avadhanula
+# Venkata Avadhanula
 
-Head of Vulnerability & Exposure Management | Cybersecurity Leadership | CTEM
+### Cybersecurity Executive | Vulnerability & Exposure Management | CTEM | Risk-Based Security
 
-Cybersecurity and information security leader with 20+ years of experience across enterprise vulnerability and exposure management, security assurance, IT risk, GRC, and regulatory compliance.
+Cybersecurity and information security leader with **20+ years of experience** across enterprise vulnerability and exposure management, security assurance, IT risk, governance, risk and compliance, and regulatory programs.
 
-Currently leading vulnerability and exposure management across multiple large-scale client accounts at IBM. Focused on risk-based prioritization, remediation governance, exposure reduction, scan coverage, and executive risk reporting.
+I focus on building measurable security programs: improving asset and assessment coverage, prioritizing material exposure, mobilizing remediation across technology teams, strengthening governance, and translating technical risk into executive decisions.
 
-Leadership impact
+## Leadership impact
 
-Reduced MTTR from 26 days to 11 days through risk-based prioritization and executive SLA reporting.
+- Reduced mean time to remediate (MTTR) from **26 days to 11 days** through risk-based prioritization and executive SLA reporting.
+- Reduced average vulnerabilities per host from **22.5 to 7.5** (approximately **67%**).
+- Expanded Qualys Cloud Agent and authenticated-scan coverage by **9x**.
+- Managed and developed a **7-person team**.
+- Helped bring patch compliance to an agreed **90% SLA**.
 
-Reduced average vulnerabilities per host from 22.5 to 7.5 (approximately 67%).
+*Metrics reflect professional experience as represented in my portfolio; they are not independently audited client disclosures.*
 
-Expanded Qualys Cloud Agent and authenticated-scan coverage by 9x.
+## Areas of focus
 
-Managed and developed a 7-person team.
+- **Exposure management:** vulnerability lifecycle, CTEM, attack surface visibility, assessment coverage, remediation governance.
+- **Risk prioritization:** CVSS, CISA KEV, EPSS, exploitability, asset criticality and business context.
+- **Enterprise leadership:** operating models, service delivery, KPI/KRI design, executive reporting, cross-functional mobilization.
+- **Platforms and workflows:** Qualys VMDR, Tenable/Nessus, Rapid7 InsightVM, ServiceNow/CMDB, Archer GRC, BigFix, Red Hat Satellite and SCCM.
+- **Security assurance and GRC:** ISO 27001, SOC 2, PCI DSS, NIST, SOX, ITGC and audit evidence.
 
-Helped bring patch compliance to an agreed 90% SLA.
+## Featured portfolio
 
-Core expertise
+| Project | What it demonstrates |
+|---|---|
+| [Cybersecurity Leadership Portfolio](https://github.com/venkata-avadhanula/cybersecurity-leadership-portfolio) | Enterprise operating models, governance, case studies and reusable frameworks |
+| [CISO Executive Risk Dashboard](https://github.com/venkata-avadhanula/ciso-executive-risk-dashboard) | Python-based vulnerability metrics and executive PowerPoint reporting |
+| [Log4j Affected Software Database](https://github.com/venkata-avadhanula/log4j-affected-db) | Contribution to a community-maintained security reference project |
 
-Vulnerability & Exposure Management · CTEM · Risk-Based Prioritization · Qualys VMDR · Tenable · Rapid7 · Remediation Governance · Security Assurance · GRC · ISO 27001 · SOC 2 · PCI DSS · NIST · SOX · Executive Reporting
+### Selected frameworks
 
-Certifications
+- [Enterprise Vulnerability & Exposure Management Operating Model](https://github.com/venkata-avadhanula/cybersecurity-leadership-portfolio/blob/main/frameworks-and-templates/enterprise-vulnerability-management-operating-model.md)
+- [CTEM Program Framework](https://github.com/venkata-avadhanula/cybersecurity-leadership-portfolio/blob/main/frameworks-and-templates/ctem-program-framework.md)
+- [Vulnerability Risk Prioritization Model](https://github.com/venkata-avadhanula/cybersecurity-leadership-portfolio/blob/main/frameworks-and-templates/vulnerability-risk-prioritization-model.md)
+- [Cloud & Container Security Governance](https://github.com/venkata-avadhanula/cybersecurity-leadership-portfolio/blob/main/frameworks-and-templates/cloud-container-security-governance.md)
+
+## Certifications
 
 CISA · CEH · ECSA · CHFI · PCI DSS CPISI · ISO 27001 ISMS Lead Auditor · ITIL V3 Foundation
 
-Portfolio
+## Connect
 
-I publish sanitized, generic case studies and program resources covering:
+- LinkedIn: [Venkata Avadhanula](https://www.linkedin.com/in/prashanth-venkat-avadhanula-a7a39b5)
+- Email: avprashanth@gmail.com
 
-Enterprise vulnerability and exposure management operating models
+---
 
-Risk-based prioritization and remediation governance
-
-Asset and scan coverage strategy
-
-OT vulnerability risk and safe remediation governance
-
-Executive risk reporting
-
-GRC and audit workflow integration
-
-Explore the full portfolio: Cybersecurity Leadership Portfolio
-
-Connect
-
-LinkedIn: Venkata Avadhanula
-
-Email: avprashanth@gmail.com
-
-All portfolio examples are sanitized and generic. No employer or client confidential information is published.
+**Confidentiality:** Portfolio materials are generic and sanitized. No employer/client confidential information, production identifiers, internal screenshots or proprietary procedures are intended to be published.
